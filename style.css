@@ -1,0 +1,160 @@
+/* خلفية */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Tajawal", sans-serif;
+  color: #fff;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.bg {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url("https://www2.0zz0.com/2025/08/21/04/837236039.jpeg") no-repeat center center / cover;
+  animation: moveBg 60s infinite alternate ease-in-out;
+  z-index: -2;
+}
+@keyframes moveBg {
+  0%   { transform: scale(1) translate(0,0); }
+  50%  { transform: scale(1.2) translate(-20px,-15px); }
+  100% { transform: scale(1.1) translate(20px,15px); }
+}
+
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.85));
+  z-index: -1;
+}
+
+/* الحاوية */
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+/* نصوص */
+.title {
+  font-size: 42px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 20px #00ffcc, 0 0 30px #00ff88;
+}
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 35px;
+  color: #ccc;
+}
+
+/* بطاقات زجاجية */
+.card {
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 25px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: 0 0 0 rgba(0,255,0,0);
+  color: #fff;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+.card:hover {
+  box-shadow: 0 10px 30px rgba(0,255,0,0.8);
+  transform: translateY(-8px) scale(1.02);
+}
+.card::after {
+  content: "";
+  position: absolute;
+  top: -100%; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(0,255,128,0.4), transparent);
+  transform: skewY(-10deg);
+  transition: 0.5s;
+}
+.card:hover::after {
+  top: 100%;
+}
+
+/* العناوين */
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  text-shadow: 0 0 8px #00ffcc;
+}
+
+/* زر النسخ */
+button {
+  background: rgba(0,255,128,0.15);
+  border: 1px solid rgba(0,255,128,0.4);
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+button:hover {
+  background: rgba(0,255,128,0.35);
+  box-shadow: 0 0 15px rgba(0,255,128,0.6);
+}
+
+/* زر الدفع */
+.pay-btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+  padding: 16px 35px;
+  border-radius: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 0 20px rgba(0,198,255,0.6);
+  transition: 0.3s;
+}
+.pay-btn:hover {
+  background: linear-gradient(135deg,#00ff88,#00c6ff);
+  transform: scale(1.08);
+  box-shadow: 0 0 30px rgba(0,255,128,0.8);
+}
+.pulse {
+  animation: pulse 2.2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 15px #00c6ff; }
+  50% { box-shadow: 0 0 35px #00ff88; }
+  100% { box-shadow: 0 0 15px #00c6ff; }
+}
+
+/* إدخال الملف */
+.file-input {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #fff;
+  width: 100%;
+  cursor: pointer;
+}
+.file-input:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+/* مركز */
+.center {
+  margin-top: 20vh;
+}
+
+/* Animation Fade */
+.fade-in { animation: fadeIn 1.5s ease; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.glow { text-shadow: 0 0 15px #00ffcc, 0 0 25px #00ff88; }

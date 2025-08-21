@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redot Pay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- خلفية -->
+  <div class="bg"></div>
+  <div class="overlay"></div>
+
+  <div class="container fade-in">
+    <h1 class="title">🪙 Redot Pay</h1>
+    <p class="subtitle">ID: 1618565643</p>
+
+    <!-- بطاقة BEP20 -->
+    <div class="card red">
+      <h2>BEP20</h2>
+      <p class="address">0x7607739F2FAf9139b1cAD6e2cC3A5FD493813Fa3</p>
+      <button onclick="copyText('0x7607739F2FAf9139b1cAD6e2cC3A5FD493813Fa3')">📋 نسخ</button>
+    </div>
+
+    <!-- بطاقة TRC20 -->
+    <div class="card blue">
+      <h2>TRC20</h2>
+      <p class="address">TNuvdmo5aJ3yWDqh1F5hPfgLsurqkeUfHo</p>
+      <button onclick="copyText('TNuvdmo5aJ3yWDqh1F5hPfgLsurqkeUfHo')">📋 نسخ</button>
+    </div>
+
+    <!-- بطاقة BaridiMob -->
+    <div class="card green">
+      <h2>BaridiMob</h2>
+      <p class="address">00799999004021171096</p>
+      <button onclick="copyText('00799999004021171096')">📋 نسخ</button>
+    </div>
+
+    <!-- الأسعار -->
+    <div class="card orange">
+      <h2>💵 الأسعار</h2>
+      <p>🔥 Crach 9000 – باقة عشرة أيام</p>
+      <p>🍏 Apple 7000 – باقة سبعة أيام</p>
+    </div>
+
+    <!-- رفع صورة الدفع -->
+    <div class="card purple">
+      <h2>📷 ارفع صورة الدفع</h2>
+      <input type="file" accept="image/*" class="file-input">
+    </div>
+
+    <!-- زر تم الدفع -->
+    <a href="index2.html" class="pay-btn pulse">✅ تم الدفع</a>
+  </div>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        alert("✅ تم نسخ العنوان!");
+      });
+    }
+  </script>
+</body>
+</html>
